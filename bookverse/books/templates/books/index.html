@@ -1,0 +1,25 @@
+{% extends 'books/base.html' %}
+
+{% block title %}Browse Books{% endblock %}
+
+{% block content %}
+<h1>Our collections</h1>
+<div class="row">
+    {% for book in books %}
+    <div class="col-md-4 mb-4">
+        <div class="card h-100">
+            {% if book.cover %}
+            <img src="{{ book.cover.url }}" class="card-img-top" alt="{{ book.title }}" style="height: 300px; object-fit: contain;">
+            {% endif %}
+            <div class="card-body">
+                <h5 class="card-title">{{ book.title }}</h5>
+                <p class="card-text">by {{ book.author }}</p>
+                <p class="card-text">{{ book.genre }}</p>
+                <p class="card-text">${{ book.price }}</p>
+                <a href="{% url 'book_detail' book.id %}" class="btn btn-success">View Details</a>
+            </div>
+        </div>
+    </div>
+    {% endfor %}
+</div>
+{% endblock %}

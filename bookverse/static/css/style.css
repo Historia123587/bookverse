@@ -1,0 +1,28 @@
+body {
+    padding-top: 56px;
+    background-color: #DDEB9D;
+}
+
+.book-cover {
+    height: 300px;
+    object-fit: contain;
+}
+
+.card:hover {
+    transform: scale(1.02);
+    transition: transform 0.2s;
+    
+}
+
+.card {
+    background-color: #A0C878;
+}
+
+.btn {
+    background-color: #A0C878;
+    border-color: #A0C878;
+    color: black;
+    
+    
+
+}
